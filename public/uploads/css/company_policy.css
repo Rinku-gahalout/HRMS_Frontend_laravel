@@ -1,0 +1,254 @@
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f3f4f6;
+    color: #1f2937;
+  }
+
+  .policy-page {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 24px;
+  }
+
+  /* Header */
+  .policy-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 32px;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 16px;
+  }
+  .policy-header h1 {
+    margin: 0;
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #111827;
+    background: linear-gradient(90deg, #2563eb, #9333ea);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .policy-sub {
+    color: #6b7280;
+    font-size: 1rem;
+    margin-top: 8px;
+  }
+
+  /* Buttons */
+  .btn-policy {
+    background: linear-gradient(135deg, #2563eb, #9333ea);
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    transition: all 0.25s ease;
+  }
+  .btn-policy:hover {
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  }
+  .btn-policy.secondary {
+    background: #f3f4f6;
+    color: #374151;
+    box-shadow: none;
+  }
+  .btn-policy.secondary:hover {
+    background: #e5e7eb;
+  }
+
+  /* Policy list */
+  .policy-list {
+    display: grid;
+    gap: 20px;
+  }
+
+  /* Policy card */
+  .policy-card {
+    position: relative;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 22px;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    overflow: hidden;
+  }
+  .policy-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 5px;
+    width: 100%;
+    background: linear-gradient(90deg, #2563eb, #9333ea);
+  }
+  .policy-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  }
+  .policy-card h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #111827;
+  }
+  .policy-card p {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #4b5563;
+  }
+  .policy-meta {
+    margin-top: 12px;
+    font-size: 0.9rem;
+    color: #6b7280;
+    font-style: italic;
+  }
+
+  /* Category accents */
+  .policy-meta span {
+    display: inline-block;
+    margin-right: 8px;
+    padding: 3px 8px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #fff;
+  }
+  .policy-meta .hr { background: #10b981; }
+  .policy-meta .security { background: #f59e0b; }
+  .policy-meta .it { background: #3b82f6; }
+
+
+  /* Add company policy page css */
+    .policy-page {
+    max-width: 800px;
+    margin: 32px auto;
+    padding: 28px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  }
+
+  .policy-header {
+    margin-bottom: 24px;
+    border-bottom: 2px solid #f3f4f6;
+    padding-bottom: 12px;
+  }
+
+  .policy-header h1 {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #111827;
+    background: linear-gradient(90deg, #2563eb, #9333ea);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .policy-header p {
+    color: #6b7280;
+    margin-top: 4px;
+  }
+
+  .policy-form .form-group {
+    margin-bottom: 20px;
+  }
+
+  .policy-form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #374151;
+  }
+
+  /* Inputs, select, textarea styling */
+  .policy-form input[type="text"],
+  .policy-form input[type="file"],
+  .policy-form input[type="date"],
+  .policy-form select,
+  .policy-form textarea {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 1rem;
+    background: #f9fafb;
+    color: #111827; /* Text is black */
+    transition: border 0.2s ease, box-shadow 0.2s ease;
+    display: block;
+  }
+
+  /* Placeholder color */
+  .policy-form input::placeholder,
+  .policy-form textarea::placeholder {
+    color: #6b7280;
+  }
+
+  .policy-form input:focus,
+  .policy-form select:focus,
+  .policy-form textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+    outline: none;
+    background: #fff;
+  }
+
+  .policy-form textarea {
+    resize: vertical;
+    min-height: 120px;
+  }
+
+  /* File input styling */
+  .policy-form input[type="file"] {
+    padding: 6px;
+    background: #fff;
+    cursor: pointer;
+  }
+
+  .btn-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  .btn-submit {
+    background: linear-gradient(135deg, #2563eb, #9333ea);
+    color: #fff;
+    padding: 12px 22px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: all 0.25s ease;
+  }
+
+  .btn-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  }
+
+  .btn-cancel {
+    background: #f3f4f6;
+    color: #374151;
+    padding: 12px 22px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: background 0.2s ease;
+    text-decoration: none;
+    display: inline-block;
+  }
+
+  .btn-cancel:hover {
+    background: #e5e7eb;
+  }

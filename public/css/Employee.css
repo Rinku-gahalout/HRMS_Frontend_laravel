@@ -1,0 +1,57 @@
+/* Employee Count Box */
+.employees-page .employee-count-box {
+    background: #17a2b8; /* Bootstrap info blue */
+    color: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+.employees-page .employee-count-box h2 { 
+    font-size: 36px; 
+    margin: 0; 
+    font-weight: bold; 
+}
+.employees-page .employee-count-box p { 
+    margin: 5px 0 0; 
+    font-size: 16px; 
+    opacity: 0.9; 
+}
+
+/* Table Styles */
+.employees-page .table thead {
+    background: #17a2b8;
+    color: #fff;
+}
+
+.employees-page .table-striped > tbody > tr:nth-of-type(odd) {
+    background-color: #f8f9fa; /* light gray stripes */
+}
+
+.employees-page .table {
+    background: #fff;
+}
+
+/* Status Badges */
+.status-item {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    display: inline-block;
+}
+.status-item.active { background: #28a745; color: #fff; } /* green */
+.status-item.inactive { background: #dc3545; color: #fff; } /* red */
+.status-item.notice-period { background: #ffc107; color: #212529; } /* yellow */
+.status-item.other { background: #17a2b8; color: #fff; } /* fallback blue */
+
+/* Action Buttons */
+.btn-sm {
+    padding: 3px 8px;
+    font-size: 12px;
+}
+.btn-info { background-color: #17a2b8 !important; border-color: #17a2b8 !important; color: #fff !important; }
+.btn-warning { background-color: #ffc107; border-color: #ffc107; color: #212529; }
+.btn-danger { background-color: #dc3545; border-color: #dc3545; color: #fff; }

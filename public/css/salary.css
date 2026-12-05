@@ -1,0 +1,104 @@
+/* Dark theme card styling */
+.card {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.7);
+}
+
+/* Dark header gradient */
+.card-header {
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    font-size: 1.1rem;
+    background: linear-gradient(135deg, #343a40, #495057);
+    color: #fff;
+}
+
+/* Table dark styling */
+.table-dark thead {
+    background-color: #212529;
+    color: #f8f9fa;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.table-dark tbody tr:hover {
+    background-color: rgba(108,117,125,0.2);
+    transform: scale(1.01);
+}
+
+/* Buttons */
+.btn-primary {
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    border: none;
+    transition: background 0.3s, transform 0.2s;
+    border-radius: 8px;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #0056b3, #003f7f);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+/* Edit and Delete buttons */
+.btn-info {
+    background: #17a2b8;
+    border: none;
+    color: #fff;
+    border-radius: 5px;
+    padding: 3px 8px;
+    font-size: 0.85rem;
+    transition: background 0.3s;
+}
+
+.btn-info:hover {
+    background: #138496;
+}
+
+.btn-danger {
+    background: #dc3545;
+    border: none;
+    color: #fff;
+    border-radius: 5px;
+    padding: 3px 8px;
+    font-size: 0.85rem;
+    transition: background 0.3s;
+}
+
+.btn-danger:hover {
+    background: #c82333;
+}
+
+/* Info icons */
+i.fas {
+    margin-right: 5px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+    .table thead {
+        display: none;
+    }
+    .table tbody tr {
+        display: block;
+        margin-bottom: 15px;
+        border: 1px solid #495057;
+        border-radius: 8px;
+        padding: 10px;
+    }
+    .table tbody td {
+        display: flex;
+        justify-content: space-between;
+        padding: 5px 0;
+    }
+    .table tbody td:last-child {
+        justify-content: flex-end;
+    }
+}

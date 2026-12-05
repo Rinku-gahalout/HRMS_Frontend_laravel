@@ -1,0 +1,187 @@
+/* ===== Page Container ===== */
+.paycontainer {
+    max-width: 1440px;
+    margin: auto;
+    padding: 2.5rem;
+    font-family: 'Inter', sans-serif;
+    color: #f1f1f1;
+    background: #0d0e12;
+    margin-top: 0px !important;
+}
+
+/* ===== Header ===== */
+h2 {
+    font-weight: 800;
+    color: #fff;
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+}
+h2 small {
+    font-weight: 400;
+    color: #ffffff;
+    font-size: 1rem;
+}
+
+/* ===== Controls / Filters ===== */
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.controls .btn, .controls .form-select {
+    border-radius: 12px;
+    padding: 0.6rem 1.2rem;
+    font-weight: 500;
+    border: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    box-shadow: 6px 6px 12px rgba(0,0,0,0.5), -6px -6px 12px rgba(255,255,255,0.05);
+    background: #1c1e24;
+    color: #fff;
+}
+
+.controls .btn:hover, .controls .form-select:focus {
+    transform: translateY(-2px);
+    box-shadow: 4px 4px 15px rgba(0,0,0,0.6), -4px -4px 15px rgba(255,255,255,0.1);
+}
+
+/* ===== Buttons ===== */
+.btn-primary {
+    background: linear-gradient(135deg, #4dabf7, #1c7ed6);
+    color: #fff;
+    font-weight: 600;
+    box-shadow: 4px 4px 12px rgba(0,0,0,0.5), -4px -4px 12px rgba(255,255,255,0.1);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 6px 6px 20px rgba(0,0,0,0.6), -6px -6px 20px rgba(255,255,255,0.15);
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #51cf66, #2b8a3e);
+    font-weight: 600;
+}
+
+.btn-success:hover {
+    transform: translateY(-2px);
+    box-shadow: 6px 6px 20px rgba(0,0,0,0.6), -6px -6px 20px rgba(255,255,255,0.15);
+}
+
+/* ===== Payroll Table Card ===== */
+.table-responsive {
+    overflow-x: auto;
+    border-radius: 20px;
+    padding: 1rem;
+    /* background: rgba(30, 30, 30, 0.6); */
+    backdrop-filter: blur(12px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.7);
+    transition: all 0.3s ease;
+}
+
+/* ===== Payroll Table ===== */
+#payrollTable {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+#payrollTable thead th {
+    background: linear-gradient(135deg, #ffffff, #ffffff);
+    color: #000000;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-align: center;
+    padding: 16px;
+    border: none;
+    border-radius: 12px 12px 0 0;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+}
+
+#payrollTable tbody td {
+    vertical-align: middle;
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    padding: 14px;
+    transition: all 0.3s ease;
+    background: rgba(20, 20, 20, 0.4);
+    border-radius: 12px;
+    margin-bottom: 8px;
+}
+
+/* ===== Row Hover Effect ===== */
+#payrollTable tbody tr:hover td {
+    background: linear-gradient(135deg, #2a2c34, #3a3d46);
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+}
+
+/* ===== Status Badges ===== */
+.badge {
+    font-weight: 600;
+    font-size: 0.85rem;
+    padding: 0.35em 0.75em;
+    border-radius: 50px;
+    text-transform: uppercase;
+    color: #fff;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.4);
+}
+
+.badge-success { background-color: #51cf66; }
+.badge-primary { background-color: #4dabf7; }
+.badge-secondary { background-color: #868e96; }
+
+/* ===== Action Buttons ===== */
+.btn-dark, .btn-outline-secondary {
+    border-radius: 12px;
+    padding: 6px 14px;
+    transition: all 0.3s ease;
+    font-size: 0.85rem;
+}
+
+.btn-dark:hover {
+    background-color: #555;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.btn-outline-secondary {
+    border: 1px solid #868e96;
+    color: #fff;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #868e96;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* ===== Responsive Table ===== */
+@media (max-width: 768px) {
+    #payrollTable thead {
+        display: none;
+    }
+    #payrollTable tbody tr {
+        display: block;
+        margin-bottom: 1rem;
+        border-radius: 16px;
+        padding: 1rem;
+        background-color: rgba(20,20,20,0.4);
+        box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+    }
+    #payrollTable tbody td {
+        display: flex;
+        justify-content: space-between;
+        padding: 0.6rem 0;
+    }
+    #payrollTable tbody td:last-child {
+        justify-content: flex-end;
+    }
+}
+.table-bordered td,
+.table-bordered th {
+    border: none; 
+}

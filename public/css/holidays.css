@@ -1,0 +1,69 @@
+    /* --- Premium Table Styling (same base style as before, shortened for clarity) --- */
+    body {
+        background: linear-gradient(135deg, #f9fafc, #eef1f7);
+        font-family: 'Poppins', sans-serif;
+        color: #333;
+    }
+
+    .holiday-container {
+        max-width: 1150px;
+        margin: 40px auto;
+        background: #fff;
+        border-radius: 20px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+        overflow: hidden;
+    }
+
+    .holiday-header {
+        background: linear-gradient(90deg, #4f46e5, #9333ea);
+        color: #fff;
+        padding: 25px 30px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        position: relative;
+    }
+
+    .holiday-header h1 { font-size: 1.8rem; font-weight: 600; }
+    .holiday-header p { font-size: 0.9rem; opacity: 0.9; }
+
+    .add-btn {
+        position: absolute;
+        right: 30px; top: 25px;
+        background: linear-gradient(90deg, #6366f1, #a855f7);
+        border: none; color: #fff;
+        padding: 8px 16px; border-radius: 10px;
+        font-size: 0.85rem; cursor: pointer;
+        transition: all 0.3s ease;
+    }
+    .add-btn:hover { transform: translateY(-2px); }
+
+    table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+    th, td { padding: 14px 20px; border-bottom: 1px solid #f0f0f0; }
+    thead { background-color: #f8f9fb; color: #555; text-transform: uppercase; font-size: 0.8rem; }
+    tr:hover { background: #f5f7ff; transition: all 0.2s; }
+
+    .badge {
+        padding: 4px 10px; border-radius: 30px; font-size: 0.75rem; font-weight: 500;
+    }
+    .badge.public { background: #e3f9e5; color: #1a7f37; }
+    .badge.religious { background: #fff8db; color: #946200; }
+    .badge.national { background: #e5f0ff; color: #1950a3; }
+
+    .status {
+        font-weight: 600;
+        padding: 4px 10px;
+        border-radius: 8px;
+        font-size: 0.8rem;
+    }
+    .status.active { background: #e3f9e5; color: #047857; }
+    .status.inactive { background: #fee2e2; color: #b91c1c; }
+
+    .action-btns { display: flex; gap: 10px; }
+    .edit-btn, .delete-btn {
+        border: none; padding: 6px 12px;
+        border-radius: 8px; font-size: 0.8rem;
+        color: #fff; cursor: pointer; transition: all 0.3s ease;
+    }
+    .edit-btn { background: linear-gradient(90deg, #3b82f6, #6366f1); }
+    .edit-btn:hover { background: #2563eb; }
+    .delete-btn { background: linear-gradient(90deg, #ef4444, #f87171); }
+    .delete-btn:hover { background: #dc2626; }
